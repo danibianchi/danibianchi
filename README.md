@@ -66,6 +66,7 @@
 
 ![Python](https://img.shields.io/badge/Python-EDE9FE?style=flat-square&logo=python&logoColor=581C87)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F3E8FF?style=flat-square&logo=javascript&logoColor=581C87)
+![TypeScript](https://img.shields.io/badge/TypeScript-E0F2FE?style=flat-square&logo=typescript&logoColor=581C87)
 ![HTML5](https://img.shields.io/badge/HTML5-FCE7F3?style=flat-square&logo=html5&logoColor=581C87)
 ![CSS3](https://img.shields.io/badge/CSS3-E0F2FE?style=flat-square&logo=css3&logoColor=581C87)
 ![Java](https://img.shields.io/badge/Java-EDE9FE?style=flat-square&logo=openjdk&logoColor=581C87)
@@ -82,11 +83,15 @@
 ![Node.js](https://img.shields.io/badge/Node.js-F3E8FF?style=flat-square&logo=nodedotjs&logoColor=581C87)
 ![MySQL](https://img.shields.io/badge/MySQL-FCE7F3?style=flat-square&logo=mysql&logoColor=581C87)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-EDE9FE?style=flat-square&logo=postgresql&logoColor=581C87)
+![Docker](https://img.shields.io/badge/Docker-E0F2FE?style=flat-square&logo=docker&logoColor=581C87)
+![Insomnia](https://img.shields.io/badge/Insomnia-EDE9FE?style=flat-square&logo=insomnia&logoColor=581C87)
 ![Git](https://img.shields.io/badge/Git-F3E8FF?style=flat-square&logo=git&logoColor=581C87)
 ![GitHub](https://img.shields.io/badge/GitHub-FCE7F3?style=flat-square&logo=github&logoColor=581C87)
 ![VS Code](https://img.shields.io/badge/VS%20Code-E0F2FE?style=flat-square&logo=visualstudiocode&logoColor=581C87)
 ![Figma](https://img.shields.io/badge/Figma-EDE9FE?style=flat-square&logo=figma&logoColor=581C87)
 ![Canva](https://img.shields.io/badge/Canva-FCE7F3?style=flat-square&logo=canva&logoColor=581C87)
+![Trello](https://img.shields.io/badge/Trello-E0F2FE?style=flat-square&logo=trello&logoColor=581C87)
+![Notion](https://img.shields.io/badge/Notion-F3E8FF?style=flat-square&logo=notion&logoColor=581C87)
 
 <br/>
 

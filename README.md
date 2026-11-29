@@ -30,7 +30,7 @@ Hoje, mergulhei de cabeça no curso de **Análise e Desenvolvimento de Sistemas 
 
 ### 🇺🇸 English
 
-Hi there! I'm **Dani** (Daniela Bianchi) ✨
+Hi there! I'm **Dani Bianchi** ✨
 
 I hold a degree in **Chemistry** and I'm currently **transitioning into Tech**, a field I've always been drawn to! Back in 8th grade I almost chose Computer Science (maybe in an alternate timeline I'd already be celebrating a decade in tech? 👀💜). During the *Blogspot* and *Tumblr* era, one of my favorite hobbies was tinkering with templates and playing around with HTML to make every page feel uniquely mine.
 

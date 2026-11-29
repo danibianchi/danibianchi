@@ -6,7 +6,7 @@
 <!-- Typing SVG -->
 <div align="center">
   <a href="https://github.com/danibianchi">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=9D4EDD&center=true&vCenter=true&width=680&lines=%E2%9C%A8+Bem-vindo(a)+ao+meu+cantinho+no+GitHub!;%F0%9F%A7%AA+De+Qu%C3%ADmica+para+Tecnologia+(ADS+-+Fatec+Indaiatuba);%F0%9F%A4%96+Explorando+o+universo+da+Intelig%C3%AAncia+Artificial;%F0%9F%92%9C+Hi!+Chemistry+grad+transitioning+into+Tech+%26+AI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=9D4EDD&center=true&vCenter=true&width=680&lines=%E2%9C%A8+Bem-vindos+ao+meu+GitHub!;%F0%9F%A7%AA+De+Qu%C3%ADmica+para+Tecnologia+(ADS+-+Fatec+Indaiatuba);%F0%9F%A4%96+Explorando+o+universo+da+Intelig%C3%AAncia+Artificial;%F0%9F%92%9C+Hi!+Chemistry+grad+transitioning+into+Tech+%26+AI" alt="Typing SVG" />
   </a>
 </div>
 
@@ -20,7 +20,7 @@
 
 ### 🇧🇷 Português
 
-Oieee! Eu sou a **Dani** (Daniela Bianchi) ✨
+Oieee! Eu sou a **Dani Bianchi** ✨
 
 Sou formada em **Química** e hoje estou em **transição de carreira para a área de Tecnologia**, um sonho antigo com o qual eu sempre flertei! Na oitava série eu quase escolhi Ciência da Computação (quem sabe em outra linha do tempo eu já estaria completando uma década na área? 👀💜). Na época do *Blogspot* e do *Tumblr*, um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara.
 

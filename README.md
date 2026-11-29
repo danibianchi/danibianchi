@@ -122,10 +122,6 @@ Now, I'm diving headfirst into **Systems Analysis and Development (ADS)** at **F
   <br/>
 
   <img width="260" src="https://user-images.githubusercontent.com/74038190/212741495-c8f8df15-ce6c-4203-a6e5-b93530e778d7.gif" alt="Cute purple coding vibe" />
-
-  <br/><br/>
-
-  <img src="https://komarev.com/ghpvc/?username=danibianchi&label=Visitas%20no%20Perfil&color=9D4EDD&style=for-the-badge" alt="Contador de visitas" />
 </div>
 
 <!-- Footer -->

@@ -1,6 +1,6 @@
-<!-- Custom 90s Windows 95 Pastel Banner -->
+<!-- Custom Retro Pastel Banner -->
 <div align="center">
-  <img width="100%" src="./assets/banner.svg?v=90s" alt="Oieee! Eu sou a Dani Bianchi - 90's Kid Edition" />
+  <img width="100%" src="./assets/banner.svg?v=3" alt="Oieee! Eu sou a Dani Bianchi" />
 </div>
 
 <br/>
@@ -15,7 +15,7 @@
         Sou formada em <strong>Química</strong> e hoje estou em <strong>transição de carreira para a área de Tecnologia</strong>, um sonho antigo com o qual eu sempre flertei! Na oitava série eu quase escolhi Ciência da Computação (quem sabe em outra linha do tempo eu já estaria completando uma década na área? 👀💜).
       </p>
       <p>
-        Como boa <strong>90's kid</strong>, na época do <em>Blogspot</em> e do <em>Tumblr</em> um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara. Hoje, mergulhei de cabeça em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>Fatec Indaiatuba</strong>, onde venho aprendendo muito todos os dias, e a área que mais brilha os meus olhos atualmente é a de <strong>Inteligência Artificial</strong> 🤖✨
+        Na época do <em>Blogspot</em> e do <em>Tumblr</em>, um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara. Hoje, mergulhei de cabeça em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>Fatec Indaiatuba</strong>, onde venho aprendendo muito todos os dias, e a área que mais brilha os meus olhos atualmente é a de <strong>Inteligência Artificial</strong> 🤖✨
       </p>
     </td>
     <td width="50%" valign="top">
@@ -25,7 +25,7 @@
         I hold a degree in <strong>Chemistry</strong> and I'm currently <strong>transitioning into Tech</strong>, a field I've always been drawn to! Back in 8th grade I almost chose Computer Science (maybe in an alternate timeline I'd already be celebrating a decade in tech? 👀💜).
       </p>
       <p>
-        As a proud <strong>90's kid</strong>, during the <em>Blogspot</em> and <em>Tumblr</em> era one of my favorite hobbies was tinkering with templates and playing around with HTML to make every page feel uniquely mine. Now, I'm diving headfirst into <strong>Systems Analysis and Development (ADS)</strong> at <strong>Fatec Indaiatuba</strong>, learning a ton every single day, and the field that excites me the most right now is <strong>Artificial Intelligence</strong> 🤖✨
+        During the <em>Blogspot</em> and <em>Tumblr</em> era, one of my favorite hobbies was tinkering with templates and playing around with HTML to make every page feel uniquely mine. Now, I'm diving headfirst into <strong>Systems Analysis and Development (ADS)</strong> at <strong>Fatec Indaiatuba</strong>, learning a ton every single day, and the field that excites me the most right now is <strong>Artificial Intelligence</strong> 🤖✨
       </p>
     </td>
   </tr>
@@ -33,7 +33,7 @@
 
 <br/>
 
-<!-- Fun 90s Kid + Chemistry + Tech Profile Card -->
+<!-- Fun Chemistry + Tech Profile Card -->
 <table>
   <tr>
     <td width="65%" valign="middle">
@@ -41,7 +41,6 @@
 ```json
 {
   "nome": "Dani Bianchi",
-  "geracao": "90's kid 💿✨",
   "formacao_anterior": "Química 🧪",
   "cursando": "ADS - Fatec Indaiatuba 💻",
   "origem_dev": "fuçando templates e HTML no Blogspot e Tumblr 💾",
@@ -138,13 +137,13 @@
 
   <br/>
 
-  <!-- Retro 90s Winamp Now Playing Widget -->
-  <img width="420" src="./assets/nowplaying.svg?v=90s" alt="Now Playing: Linkin Park - In The End" />
+  <!-- Retro Winamp Now Playing Widget -->
+  <img width="420" src="./assets/nowplaying.svg?v=3" alt="Now Playing: Linkin Park - Papercut" />
 </div>
 
 <br/>
 
-<!-- Custom 90s Windows 95 Pastel Taskbar Footer -->
+<!-- Custom Pastel Taskbar Footer -->
 <div align="center">
-  <img width="100%" src="./assets/footer.svg?v=90s" alt="Barra de tarefas Windows 95 - feito com amor por Dani Bianchi" />
+  <img width="100%" src="./assets/footer.svg?v=3" alt="Feito com amor por Dani Bianchi" />
 </div>

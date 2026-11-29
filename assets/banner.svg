@@ -27,7 +27,7 @@
     </style>
   </defs>
 
-  <!-- Retro 90s Drop Shadow -->
+  <!-- Retro Drop Shadow -->
   <rect x="14" y="14" width="858" height="238" fill="#C084FC" fill-opacity="0.45" />
 
   <!-- Outer Win95 Window Frame -->
@@ -42,18 +42,16 @@
   <!-- Classic Win95 Title Bar -->
   <rect x="14" y="14" width="846" height="30" fill="url(#titleBarGrad)" />
   <text x="26" y="34" font-family="'Courier New', 'Lucida Console', monospace" font-size="14" font-weight="700" fill="#FFFFFF">
-    💾 dani_bianchi.exe • 90's Kid Edition
+    💾 dani_bianchi.exe
   </text>
 
   <!-- Classic Win95 Window Control Buttons (_, [], X) -->
-  <!-- Minimize -->
   <g>
     <rect x="782" y="19" width="22" height="20" fill="#F3E8FF" stroke="#581C87" stroke-width="1.5" />
     <line x1="783" y1="20" x2="803" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
     <line x1="783" y1="20" x2="783" y2="38" stroke="#FFFFFF" stroke-width="1.5" />
     <rect x="788" y="33" width="10" height="2.5" fill="#581C87" />
   </g>
-  <!-- Maximize -->
   <g>
     <rect x="807" y="19" width="22" height="20" fill="#F3E8FF" stroke="#581C87" stroke-width="1.5" />
     <line x1="808" y1="20" x2="828" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
@@ -61,7 +59,6 @@
     <rect x="812" y="24" width="12" height="10" fill="none" stroke="#581C87" stroke-width="1.8" />
     <line x1="812" y1="26" x2="824" y2="26" stroke="#581C87" stroke-width="2" />
   </g>
-  <!-- Close -->
   <g>
     <rect x="832" y="19" width="22" height="20" fill="#FCE7F3" stroke="#581C87" stroke-width="1.5" />
     <line x1="833" y1="20" x2="853" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
@@ -73,7 +70,7 @@
   <rect x="14" y="44" width="846" height="24" fill="#F3E8FF" />
   <line x1="14" y1="68" x2="860" y2="68" stroke="#C084FC" stroke-width="1.5" />
   <text x="26" y="60" font-family="'Courier New', monospace" font-size="12.5" font-weight="700" fill="#581C87">
-    File    Edit    View    Favorites    90s_Vibes    Help
+    File    Edit    View    Favorites    Help
   </text>
 
   <!-- Main Retro Grid Content Area -->
@@ -107,40 +104,29 @@
     Oieee! Eu sou a Dani Bianchi<tspan class="blink" fill="#EC4899">_</tspan>
   </text>
 
-  <!-- Classic Win95 3D Pill Buttons -->
-  <g font-family="'Courier New', monospace" font-size="13" font-weight="700">
+  <!-- Classic Win95 3D Buttons (Centered, Clean) -->
+  <g font-family="'Courier New', monospace" font-size="13.5" font-weight="700">
     <!-- Button 1 -->
-    <rect x="150" y="156" width="196" height="30" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.5" />
-    <line x1="152" y1="184" x2="344" y2="184" stroke="#C084FC" stroke-width="2" />
-    <line x1="344" y1="158" x2="344" y2="184" stroke="#C084FC" stroke-width="2" />
-    <text x="248" y="175" text-anchor="middle" fill="#581C87">🧪 Química ➔ Tech</text>
+    <rect x="206" y="156" width="210" height="30" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.5" />
+    <line x1="208" y1="184" x2="414" y2="184" stroke="#C084FC" stroke-width="2" />
+    <line x1="414" y1="158" x2="414" y2="184" stroke="#C084FC" stroke-width="2" />
+    <text x="311" y="175" text-anchor="middle" fill="#581C87">🧪 Química ➔ Tech</text>
 
     <!-- Button 2 -->
-    <rect x="360" y="156" width="214" height="30" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.5" />
-    <line x1="362" y1="184" x2="572" y2="184" stroke="#C084FC" stroke-width="2" />
-    <line x1="572" y1="158" x2="572" y2="184" stroke="#C084FC" stroke-width="2" />
-    <text x="467" y="175" text-anchor="middle" fill="#581C87">💻 ADS • Fatec</text>
-
-    <!-- Button 3 -->
-    <rect x="588" y="156" width="142" height="30" fill="#FCE7F3" stroke="#6B21A8" stroke-width="1.5" />
-    <line x1="590" y1="184" x2="728" y2="184" stroke="#F472B6" stroke-width="2" />
-    <line x1="728" y1="158" x2="728" y2="184" stroke="#F472B6" stroke-width="2" />
-    <text x="659" y="175" text-anchor="middle" fill="#7E22CE">💿 90's Kid</text>
+    <rect x="434" y="156" width="240" height="30" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.5" />
+    <line x1="436" y1="184" x2="672" y2="184" stroke="#C084FC" stroke-width="2" />
+    <line x1="672" y1="158" x2="672" y2="184" stroke="#C084FC" stroke-width="2" />
+    <text x="554" y="175" text-anchor="middle" fill="#581C87">ADS • Fatec Indaiatuba</text>
   </g>
 
   <!-- Classic Win95 Bottom Status Bar -->
-  <rect x="16" y="220" width="240" height="20" fill="#F3E8FF" stroke="#C084FC" stroke-width="1" />
+  <rect x="16" y="220" width="220" height="20" fill="#F3E8FF" stroke="#C084FC" stroke-width="1" />
   <text x="24" y="234" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#6B21A8">
     Ready... 💜
   </text>
 
-  <rect x="260" y="220" width="440" height="20" fill="#F3E8FF" stroke="#C084FC" stroke-width="1" />
-  <text x="480" y="234" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#6B21A8">
+  <rect x="240" y="220" width="618" height="20" fill="#F3E8FF" stroke="#C084FC" stroke-width="1" />
+  <text x="549" y="234" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#6B21A8">
     ✨ bem-vindos ao meu github ✨
-  </text>
-
-  <rect x="704" y="220" width="154" height="20" fill="#FCE7F3" stroke="#C084FC" stroke-width="1" />
-  <text x="781" y="234" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#7E22CE">
-    100% 90's vibes
   </text>
 </svg>

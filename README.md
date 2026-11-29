@@ -127,9 +127,6 @@
     <a href="https://www.linkedin.com/in/daniela-bianchi/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-F3E8FF?style=for-the-badge&logo=linkedin&logoColor=581C87" alt="LinkedIn" />
     </a>
-    <a href="https://www.instagram.com/danivbianchi/" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-FCE7F3?style=for-the-badge&logo=instagram&logoColor=7E22CE" alt="Instagram" />
-    </a>
     <a href="https://github.com/danibianchi" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-E0F2FE?style=for-the-badge&logo=github&logoColor=581C87" alt="GitHub" />
     </a>

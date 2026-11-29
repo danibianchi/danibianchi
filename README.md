@@ -74,24 +74,45 @@
 ![C++](https://img.shields.io/badge/C++-FCE7F3?style=flat-square&logo=cplusplus&logoColor=581C87)
 ![C#](https://img.shields.io/badge/C%23-E0F2FE?style=flat-square&logo=sharp&logoColor=581C87)
 ![SQL](https://img.shields.io/badge/SQL-EDE9FE?style=flat-square&logo=databricks&logoColor=581C87)
+![Shell Script](https://img.shields.io/badge/Shell%20Script-F3E8FF?style=flat-square&logo=gnubash&logoColor=581C87)
+![Markdown](https://img.shields.io/badge/Markdown-FCE7F3?style=flat-square&logo=markdown&logoColor=581C87)
 
 <br/>
 
-**🧰 Frameworks, Bancos de Dados & Ferramentas | Frameworks, Databases & Tools**
+**🧩 Frameworks & Bibliotecas | Frameworks & Libraries**
 
 ![React](https://img.shields.io/badge/React-E0F2FE?style=flat-square&logo=react&logoColor=581C87)
-![Node.js](https://img.shields.io/badge/Node.js-F3E8FF?style=flat-square&logo=nodedotjs&logoColor=581C87)
+![React Native](https://img.shields.io/badge/React%20Native-F3E8FF?style=flat-square&logo=react&logoColor=581C87)
+![Next.js](https://img.shields.io/badge/Next.js-EDE9FE?style=flat-square&logo=nextdotjs&logoColor=581C87)
+![Node.js](https://img.shields.io/badge/Node.js-FCE7F3?style=flat-square&logo=nodedotjs&logoColor=581C87)
+![Express](https://img.shields.io/badge/Express-E0F2FE?style=flat-square&logo=express&logoColor=581C87)
+![FastAPI](https://img.shields.io/badge/FastAPI-F3E8FF?style=flat-square&logo=fastapi&logoColor=581C87)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-FCE7F3?style=flat-square&logo=springboot&logoColor=581C87)
+
+<br/>
+
+**🗄️ Bancos de Dados | Databases**
+
 ![MySQL](https://img.shields.io/badge/MySQL-EDE9FE?style=flat-square&logo=mysql&logoColor=581C87)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E0F2FE?style=flat-square&logo=postgresql&logoColor=581C87)
 ![SQLite](https://img.shields.io/badge/SQLite-F3E8FF?style=flat-square&logo=sqlite&logoColor=581C87)
-![MongoDB](https://img.shields.io/badge/MongoDB-FCE7F3?style=flat-square&logo=mongodb&logoColor=581C87)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-FCE7F3?style=flat-square&logo=microsoftsqlserver&logoColor=581C87)
+![MongoDB](https://img.shields.io/badge/MongoDB-EDE9FE?style=flat-square&logo=mongodb&logoColor=581C87)
+
+<br/>
+
+**🧰 Ferramentas & Cloud | Tools & Cloud**
+
 ![Docker](https://img.shields.io/badge/Docker-E0F2FE?style=flat-square&logo=docker&logoColor=581C87)
-![Insomnia](https://img.shields.io/badge/Insomnia-EDE9FE?style=flat-square&logo=insomnia&logoColor=581C87)
-![Swagger](https://img.shields.io/badge/Swagger-F3E8FF?style=flat-square&logo=swagger&logoColor=581C87)
 ![Git](https://img.shields.io/badge/Git-FCE7F3?style=flat-square&logo=git&logoColor=581C87)
 ![GitHub](https://img.shields.io/badge/GitHub-EDE9FE?style=flat-square&logo=github&logoColor=581C87)
-![VS Code](https://img.shields.io/badge/VS%20Code-E0F2FE?style=flat-square&logo=visualstudiocode&logoColor=581C87)
+![npm](https://img.shields.io/badge/npm-F3E8FF?style=flat-square&logo=npm&logoColor=581C87)
+![Netlify](https://img.shields.io/badge/Netlify-E0F2FE?style=flat-square&logo=netlify&logoColor=581C87)
+![Render](https://img.shields.io/badge/Render-EDE9FE?style=flat-square&logo=render&logoColor=581C87)
+![Insomnia](https://img.shields.io/badge/Insomnia-F3E8FF?style=flat-square&logo=insomnia&logoColor=581C87)
+![Swagger](https://img.shields.io/badge/Swagger-FCE7F3?style=flat-square&logo=swagger&logoColor=581C87)
+![pgAdmin](https://img.shields.io/badge/pgAdmin-E0F2FE?style=flat-square&logo=postgresql&logoColor=581C87)
+![VS Code](https://img.shields.io/badge/VS%20Code-EDE9FE?style=flat-square&logo=visualstudiocode&logoColor=581C87)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-F3E8FF?style=flat-square&logo=intellijidea&logoColor=581C87)
 ![Eclipse](https://img.shields.io/badge/Eclipse-FCE7F3?style=flat-square&logo=eclipseide&logoColor=581C87)
 ![Draw.io](https://img.shields.io/badge/Draw.io-EDE9FE?style=flat-square&logo=diagramsdotnet&logoColor=581C87)

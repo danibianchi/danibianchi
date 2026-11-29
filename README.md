@@ -1,131 +1,144 @@
-<!-- Banner Header -->
+<!-- Custom Retro Pastel Browser Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E0AAFF,50:C77DFF,100:9D4EDD&height=210&section=header&text=Oi,%20eu%20sou%20a%20Dani!&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Qu%C3%ADmica%20em%20transi%C3%A7%C3%A3o%20para%20Tech%20%7C%20Estudante%20de%20ADS&descAlignY=63&descSize=16" alt="Banner Oi, eu sou a Dani" />
-</div>
-
-<!-- Typing SVG -->
-<div align="center">
-  <a href="https://github.com/danibianchi">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=9D4EDD&center=true&vCenter=true&width=680&lines=%E2%9C%A8+Bem-vindos+ao+meu+GitHub!;%F0%9F%A7%AA+De+Qu%C3%ADmica+para+Tecnologia+(ADS+-+Fatec+Indaiatuba);%F0%9F%A4%96+Explorando+o+universo+da+Intelig%C3%AAncia+Artificial;%F0%9F%92%9C+Hi!+Chemistry+grad+transitioning+into+Tech+%26+AI" alt="Typing SVG" />
-  </a>
+  <img width="100%" src="./assets/banner.svg" alt="Oieee! Eu sou a Dani Bianchi" />
 </div>
 
 <br/>
 
----
-
-## 💜 Sobre mim | About me
-
-<img align="right" width="230" src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" alt="Cute purple laptop coding animation" />
-
-### 🇧🇷 Português
-
-Oieee! Eu sou a **Dani Bianchi** ✨
-
-Sou formada em **Química** e hoje estou em **transição de carreira para a área de Tecnologia**, um sonho antigo com o qual eu sempre flertei! Na oitava série eu quase escolhi Ciência da Computação (quem sabe em outra linha do tempo eu já estaria completando uma década na área? 👀💜). Na época do *Blogspot* e do *Tumblr*, um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara.
-
-Hoje, mergulhei de cabeça no curso de **Análise e Desenvolvimento de Sistemas (ADS)** na **Fatec Indaiatuba**, onde venho aprendendo muito todos os dias, e a área que mais brilha os meus olhos atualmente é a de **Inteligência Artificial** 🤖✨
-
-<br/>
-
-### 🇺🇸 English
-
-Hi there! I'm **Dani Bianchi** ✨
-
-I hold a degree in **Chemistry** and I'm currently **transitioning into Tech**, a field I've always been drawn to! Back in 8th grade I almost chose Computer Science (maybe in an alternate timeline I'd already be celebrating a decade in tech? 👀💜). During the *Blogspot* and *Tumblr* era, one of my favorite hobbies was tinkering with templates and playing around with HTML to make every page feel uniquely mine.
-
-Now, I'm diving headfirst into **Systems Analysis and Development (ADS)** at **Fatec Indaiatuba**, learning a ton every single day, and the field that excites me the most right now is **Artificial Intelligence** 🤖✨
-
-<br clear="both"/>
-
----
-
-## 🛠️ Tecnologias & Estudos | Tech Stack & Learning
-
-<div align="center">
-
-*🌱 Em constante aprendizagem, explorando novas ferramentas e evoluindo um commit por vez!*  
-*🌱 Always learning, exploring new tools and growing one commit at a time!*
+<!-- Bilingual About Me in Side-by-Side Cards -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🇧🇷 Sobre mim</h3>
+      <p>Oieee! Eu sou a <strong>Dani Bianchi</strong> ✨</p>
+      <p>
+        Sou formada em <strong>Química</strong> e hoje estou em <strong>transição de carreira para a área de Tecnologia</strong>, um sonho antigo com o qual eu sempre flertei! Na oitava série eu quase escolhi Ciência da Computação (quem sabe em outra linha do tempo eu já estaria completando uma década na área? 👀💜).
+      </p>
+      <p>
+        Na época do <em>Blogspot</em> e do <em>Tumblr</em>, um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara. Hoje, mergulhei de cabeça em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>Fatec Indaiatuba</strong>, onde venho aprendendo muito todos os dias, e a área que mais brilha os meus olhos atualmente é a de <strong>Inteligência Artificial</strong> 🤖✨
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🇺🇸 About me</h3>
+      <p>Hi there! I'm <strong>Dani Bianchi</strong> ✨</p>
+      <p>
+        I hold a degree in <strong>Chemistry</strong> and I'm currently <strong>transitioning into Tech</strong>, a field I've always been drawn to! Back in 8th grade I almost chose Computer Science (maybe in an alternate timeline I'd already be celebrating a decade in tech? 👀💜).
+      </p>
+      <p>
+        During the <em>Blogspot</em> and <em>Tumblr</em> era, one of my favorite hobbies was tinkering with templates and playing around with HTML to make every page feel uniquely mine. Now, I'm diving headfirst into <strong>Systems Analysis and Development (ADS)</strong> at <strong>Fatec Indaiatuba</strong>, learning a ton every single day, and the field that excites me the most right now is <strong>Artificial Intelligence</strong> 🤖✨
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-### 💻 Linguagens | Languages
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-9D4EDD?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-B388EB?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-9D4EDD?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Java-7B2CBF?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-9D4EDD?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-7B2CBF?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-9D4EDD?style=for-the-badge&logo=sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/SQL-B388EB?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
-</p>
+<!-- Fun Chemistry + Tech Profile Card -->
+<table>
+  <tr>
+    <td width="65%" valign="middle">
 
-### 🧰 Frameworks, Bancos de Dados & Ferramentas | Frameworks, Databases & Tools
-<p>
-  <img src="https://img.shields.io/badge/React-9D4EDD?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-7B2CBF?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/MySQL-9D4EDD?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-7B2CBF?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Git-B388EB?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-7B2CBF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-9D4EDD?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Figma-B388EB?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Canva-9D4EDD?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-</p>
+```json
+{
+  "nome": "Dani Bianchi",
+  "formacao_anterior": "Química 🧪",
+  "cursando": "ADS - Fatec Indaiatuba 💻",
+  "origem_dev": "fuçando templates e HTML no Blogspot e Tumblr ✨",
+  "area_favorita": "Inteligência Artificial 🤖",
+  "status": "aprendendo muito, um commit por vez 💜"
+}
+```
 
-### 🤖 IA & Dados (Explorando) | AI & Data (Exploring)
-<p>
-  <img src="https://img.shields.io/badge/IA%20Generativa%20%26%20Prompts-7B2CBF?style=for-the-badge&logo=openai&logoColor=white" alt="IA Generativa e Engenharia de Prompt" />
-  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-9D4EDD?style=for-the-badge&logo=probot&logoColor=white" alt="Fundamentos de IA e Machine Learning" />
-  <img src="https://img.shields.io/badge/Power%20BI-B388EB?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-7B2CBF?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-</p>
+</td>
+    <td width="35%" align="center" valign="middle">
+      <img width="210" src="https://media3.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Cute cat coding" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 🪻 Tecnologias & Estudos | Tech Stack & Learning
+
+<div align="center">
+
+**💻 Linguagens | Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F3E8FF?style=for-the-badge&logo=javascript&logoColor=6B21A8)
+![HTML5](https://img.shields.io/badge/HTML5-EDE9FE?style=for-the-badge&logo=html5&logoColor=6B21A8)
+![CSS3](https://img.shields.io/badge/CSS3-F3E8FF?style=for-the-badge&logo=css3&logoColor=6B21A8)
+![Java](https://img.shields.io/badge/Java-EDE9FE?style=for-the-badge&logo=openjdk&logoColor=6B21A8)
+![C](https://img.shields.io/badge/C-F3E8FF?style=for-the-badge&logo=c&logoColor=6B21A8)
+![C++](https://img.shields.io/badge/C++-EDE9FE?style=for-the-badge&logo=cplusplus&logoColor=6B21A8)
+![C#](https://img.shields.io/badge/C%23-F3E8FF?style=for-the-badge&logo=sharp&logoColor=6B21A8)
+![SQL](https://img.shields.io/badge/SQL-EDE9FE?style=for-the-badge&logo=databricks&logoColor=6B21A8)
+
+<br/>
+
+**🧰 Frameworks, Bancos de Dados & Ferramentas | Frameworks, Databases & Tools**
+
+![React](https://img.shields.io/badge/React-FCE7F3?style=for-the-badge&logo=react&logoColor=7E22CE)
+![Node.js](https://img.shields.io/badge/Node.js-F3E8FF?style=for-the-badge&logo=nodedotjs&logoColor=7E22CE)
+![MySQL](https://img.shields.io/badge/MySQL-FCE7F3?style=for-the-badge&logo=mysql&logoColor=7E22CE)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F3E8FF?style=for-the-badge&logo=postgresql&logoColor=7E22CE)
+![Git](https://img.shields.io/badge/Git-FCE7F3?style=for-the-badge&logo=git&logoColor=7E22CE)
+![GitHub](https://img.shields.io/badge/GitHub-F3E8FF?style=for-the-badge&logo=github&logoColor=7E22CE)
+![VS Code](https://img.shields.io/badge/VS%20Code-FCE7F3?style=for-the-badge&logo=visualstudiocode&logoColor=7E22CE)
+![Figma](https://img.shields.io/badge/Figma-F3E8FF?style=for-the-badge&logo=figma&logoColor=7E22CE)
+![Canva](https://img.shields.io/badge/Canva-FCE7F3?style=for-the-badge&logo=canva&logoColor=7E22CE)
+
+<br/>
+
+**🤖 IA & Dados (Explorando) | AI & Data (Exploring)**
+
+![IA Generativa](https://img.shields.io/badge/IA%20Generativa%20%26%20Prompts-EDE9FE?style=for-the-badge&logo=openai&logoColor=6B21A8)
+![AI & ML](https://img.shields.io/badge/AI%20%26%20Machine%20Learning-FCE7F3?style=for-the-badge&logo=probot&logoColor=6B21A8)
+![Power BI](https://img.shields.io/badge/Power%20BI-EDE9FE?style=for-the-badge&logo=powerbi&logoColor=6B21A8)
+![Excel](https://img.shields.io/badge/Excel-FCE7F3?style=for-the-badge&logo=microsoftexcel&logoColor=6B21A8)
 
 </div>
 
----
+<br/>
 
-## 📊 Estatísticas do GitHub | GitHub Stats
+## 📈 Estatísticas | GitHub Stats
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=danibianchi&show_icons=true&hide_border=true&bg_color=1A1423&title_color=E0AAFF&icon_color=C77DFF&text_color=F3E8FF&include_all_commits=true" alt="Estatísticas do GitHub de Daniela Bianchi" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danibianchi&layout=compact&hide_border=true&bg_color=1A1423&title_color=E0AAFF&text_color=F3E8FF" alt="Linguagens mais usadas por Daniela Bianchi" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=danibianchi&show_icons=true&bg_color=FAF5FF&title_color=6B21A8&icon_color=A855F7&text_color=4C1D95&border_color=E9D5FF&border_radius=14&include_all_commits=true" alt="Estatísticas do GitHub de Dani Bianchi" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danibianchi&layout=compact&bg_color=FAF5FF&title_color=6B21A8&text_color=4C1D95&border_color=E9D5FF&border_radius=14" alt="Linguagens mais usadas por Dani Bianchi" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=danibianchi&hide_border=true&background=1A1423&ring=C77DFF&fire=E0AAFF&currStreakLabel=E0AAFF&sideLabels=F3E8FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C77DFF" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=danibianchi&background=FAF5FF&border=E9D5FF&border_radius=14&ring=A855F7&fire=C084FC&currStreakLabel=6B21A8&sideLabels=6B21A8&currStreakNum=4C1D95&sideNums=4C1D95&dates=7E22CE" alt="GitHub Streak Stats" />
 </div>
 
----
+<br/>
 
 ## 💌 Vamos nos conectar? | Let's connect!
 
 <div align="center">
-  <p>Adoro trocar ideias sobre transição de carreira, estudos de tecnologia e Inteligência Artificial! 💜<br/>
-  <em>I'd love to connect and chat about career transitions, tech studies, and Artificial Intelligence!</em></p>
+  <p>
+    Adoro trocar ideias sobre transição de carreira, estudos de tecnologia e Inteligência Artificial! 💜<br/>
+    <em>I'd love to connect and chat about career transitions, tech studies, and Artificial Intelligence!</em>
+  </p>
 
   <p>
     <a href="https://www.linkedin.com/in/daniela-bianchi/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-F3E8FF?style=for-the-badge&logo=linkedin&logoColor=6B21A8" alt="LinkedIn" />
     </a>
     <a href="https://www.instagram.com/danivbianchi/" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-9D4EDD?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+      <img src="https://img.shields.io/badge/Instagram-FCE7F3?style=for-the-badge&logo=instagram&logoColor=7E22CE" alt="Instagram" />
     </a>
     <a href="https://github.com/danibianchi" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-5A189A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-EDE9FE?style=for-the-badge&logo=github&logoColor=6B21A8" alt="GitHub" />
     </a>
   </p>
-
-  <br/>
-
-  <img width="260" src="https://user-images.githubusercontent.com/74038190/212741495-c8f8df15-ce6c-4203-a6e5-b93530e778d7.gif" alt="Cute purple coding vibe" />
 </div>
 
-<!-- Footer -->
+<br/>
+
+<!-- Custom Pastel Footer -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E0AAFF,50:C77DFF,100:9D4EDD&height=110&section=footer" alt="Footer" />
-  <p><sub>Feito com 💜 por Daniela Bianchi | Made with 💜 by Daniela Bianchi</sub></p>
+  <img width="100%" src="./assets/footer.svg" alt="Feito com amor por Dani Bianchi" />
 </div>

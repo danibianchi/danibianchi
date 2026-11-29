@@ -34,9 +34,10 @@
 <br/>
 
 <!-- Fun Chemistry + Tech Profile Card -->
+<div align="center">
 <table>
   <tr>
-    <td width="65%" valign="middle">
+    <td valign="middle">
 
 ```json
 {
@@ -50,11 +51,12 @@
 ```
 
 </td>
-    <td width="35%" align="center" valign="middle">
+    <td align="center" valign="middle">
       <img width="210" src="https://media3.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Cute cat coding" />
     </td>
   </tr>
 </table>
+</div>
 
 <br/>
 

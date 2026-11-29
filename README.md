@@ -1,6 +1,6 @@
 <!-- Banner Header -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E0AAFF,50:C77DFF,100:9D4EDD&height=210&section=header&text=Oi,%20eu%20sou%20a%20Dani!&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Qu%C3%ADmica%20em%20transi%C3%A7%C3%A3o%20para%20Tech%20%7C%20Estudante%20de%20ADS%20%7C%20Apaixonada%20por%20IA&descAlignY=63&descSize=16" alt="Banner Oi, eu sou a Dani" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E0AAFF,50:C77DFF,100:9D4EDD&height=210&section=header&text=Oi,%20eu%20sou%20a%20Dani!&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Qu%C3%ADmica%20em%20transi%C3%A7%C3%A3o%20para%20Tech%20%7C%20Estudante%20de%20ADS&descAlignY=63&descSize=16" alt="Banner Oi, eu sou a Dani" />
 </div>
 
 <!-- Typing SVG -->

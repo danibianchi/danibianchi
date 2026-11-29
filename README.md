@@ -12,7 +12,7 @@
       <h3>🇧🇷 Sobre mim</h3>
       <p>Oieee! Eu sou a <strong>Dani Bianchi</strong> ✨</p>
       <p>
-        Sou formada em <strong>Química</strong> e hoje estou em <strong>transição de carreira para a área de Tecnologia</strong>, um sonho antigo com o qual eu sempre flertei! Na oitava série, Ciência da Computação estava na minha lista de cursos para prestar vestibular, mas em algum momento a Química venceu (quem sabe em outra linha do tempo eu já estaria completando uma década na área? 👀💜).
+        Sou formada em <strong>Química</strong> e hoje estou em <strong>transição de carreira para a área de Tecnologia</strong>, um sonho antigo com o qual eu sempre flertei! Na oitava série, Ciência da Computação estava na minha lista de cursos para prestar vestibular, mas em algum momento a Química venceu (quem sabe em outra linha do tempo eu já estaria completando uma década na área da tecnologia? 👀💜).
       </p>
       <p>
         Como boa <strong>90's kid</strong>, na época do <em>Blogspot</em> e do <em>Tumblr</em> um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara. Hoje, mergulhei de cabeça em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>Fatec Indaiatuba</strong>, onde venho aprendendo muito todos os dias, e a área que mais brilha os meus olhos atualmente é a de <strong>Inteligência Artificial</strong> 🤖✨

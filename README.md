@@ -1,6 +1,6 @@
-<!-- Custom Retro Pastel Banner -->
+<!-- Custom Retro Pastel Banner with Sliding Winamp Notification -->
 <div align="center">
-  <img width="100%" src="./assets/banner.svg?v=3" alt="Oieee! Eu sou a Dani Bianchi" />
+  <img width="100%" src="./assets/hero-banner.svg" alt="Oieee! Eu sou a Dani Bianchi" />
 </div>
 
 <br/>
@@ -134,16 +134,11 @@
       <img src="https://img.shields.io/badge/GitHub-E0F2FE?style=for-the-badge&logo=github&logoColor=581C87" alt="GitHub" />
     </a>
   </p>
-
-  <br/>
-
-  <!-- Retro Winamp Now Playing Widget -->
-  <img width="420" src="./assets/nowplaying.svg?v=3" alt="Now Playing: Linkin Park - Papercut" />
 </div>
 
 <br/>
 
 <!-- Custom Pastel Taskbar Footer -->
 <div align="center">
-  <img width="100%" src="./assets/footer.svg?v=3" alt="Feito com amor por Dani Bianchi" />
+  <img width="100%" src="./assets/footer.svg?v=4" alt="Feito com amor por Dani Bianchi" />
 </div>

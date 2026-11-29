@@ -1,0 +1,187 @@
+<svg width="880" height="296" viewBox="0 0 880 296" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="titleBarGrad" x1="16" y1="16" x2="864" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7E22CE" />
+      <stop offset="55%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+    <linearGradient id="winampBar" x1="548" y1="178" x2="850" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B21A8" />
+      <stop offset="60%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="68" x2="880" y2="254" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF5FF" />
+      <stop offset="50%" stop-color="#F3E8FF" />
+      <stop offset="100%" stop-color="#FCE7F3" />
+    </linearGradient>
+    <pattern id="retroGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8B4FE" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+    <clipPath id="screenClip">
+      <rect x="16" y="70" width="842" height="184" />
+    </clipPath>
+    <style>
+      .blink { animation: blink 1.2s steps(2, start) infinite; }
+      .twinkle1 { animation: twinkle 2.2s ease-in-out infinite; }
+      .twinkle2 { animation: twinkle 2.8s ease-in-out 0.9s infinite; }
+      .toast {
+        animation: slideToast 9s ease-in-out infinite;
+      }
+      .bar1 { animation: eq1 0.65s ease-in-out infinite alternate; }
+      .bar2 { animation: eq2 0.5s ease-in-out infinite alternate; }
+      .bar3 { animation: eq3 0.8s ease-in-out infinite alternate; }
+      .bar4 { animation: eq4 0.55s ease-in-out infinite alternate; }
+      .bar5 { animation: eq5 0.7s ease-in-out infinite alternate; }
+
+      @keyframes blink {
+        to { visibility: hidden; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 1; }
+      }
+      @keyframes slideToast {
+        0%, 8% { transform: translateY(88px); opacity: 0; }
+        16%, 76% { transform: translateY(0px); opacity: 1; }
+        84%, 100% { transform: translateY(88px); opacity: 0; }
+      }
+      @keyframes eq1 { 0% { height: 5px; y: 230px; } 100% { height: 18px; y: 217px; } }
+      @keyframes eq2 { 0% { height: 12px; y: 223px; } 100% { height: 22px; y: 213px; } }
+      @keyframes eq3 { 0% { height: 7px; y: 228px; } 100% { height: 20px; y: 215px; } }
+      @keyframes eq4 { 0% { height: 14px; y: 221px; } 100% { height: 8px; y: 227px; } }
+      @keyframes eq5 { 0% { height: 6px; y: 229px; } 100% { height: 17px; y: 218px; } }
+    </style>
+  </defs>
+
+  <!-- Retro Drop Shadow -->
+  <rect x="14" y="14" width="858" height="274" fill="#C084FC" fill-opacity="0.45" />
+
+  <!-- Outer Win95 Window Frame -->
+  <rect x="8" y="8" width="858" height="274" fill="#EDE9FE" stroke="#6B21A8" stroke-width="2" />
+  <line x1="10" y1="10" x2="864" y2="10" stroke="#FFFFFF" stroke-width="2" />
+  <line x1="10" y1="10" x2="10" y2="280" stroke="#FFFFFF" stroke-width="2" />
+  <line x1="10" y1="280" x2="864" y2="280" stroke="#A855F7" stroke-width="2" />
+  <line x1="864" y1="10" x2="864" y2="280" stroke="#A855F7" stroke-width="2" />
+
+  <!-- Classic Win95 Title Bar -->
+  <rect x="14" y="14" width="846" height="30" fill="url(#titleBarGrad)" />
+  <text x="26" y="34" font-family="'Courier New', 'Lucida Console', monospace" font-size="14" font-weight="700" fill="#FFFFFF">
+    💾 dani_bianchi.exe
+  </text>
+
+  <!-- Classic Win95 Window Control Buttons (_, [], X) -->
+  <g>
+    <rect x="782" y="19" width="22" height="20" fill="#F3E8FF" stroke="#581C87" stroke-width="1.5" />
+    <line x1="783" y1="20" x2="803" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
+    <line x1="783" y1="20" x2="783" y2="38" stroke="#FFFFFF" stroke-width="1.5" />
+    <rect x="788" y="33" width="10" height="2.5" fill="#581C87" />
+  </g>
+  <g>
+    <rect x="807" y="19" width="22" height="20" fill="#F3E8FF" stroke="#581C87" stroke-width="1.5" />
+    <line x1="808" y1="20" x2="828" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
+    <line x1="808" y1="20" x2="808" y2="38" stroke="#FFFFFF" stroke-width="1.5" />
+    <rect x="812" y="24" width="12" height="10" fill="none" stroke="#581C87" stroke-width="1.8" />
+    <line x1="812" y1="26" x2="824" y2="26" stroke="#581C87" stroke-width="2" />
+  </g>
+  <g>
+    <rect x="832" y="19" width="22" height="20" fill="#FCE7F3" stroke="#581C87" stroke-width="1.5" />
+    <line x1="833" y1="20" x2="853" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
+    <line x1="833" y1="20" x2="833" y2="38" stroke="#FFFFFF" stroke-width="1.5" />
+    <path d="M838 24 L848 34 M848 24 L838 34" stroke="#581C87" stroke-width="2" stroke-linecap="square" />
+  </g>
+
+  <!-- Classic Menu Bar -->
+  <rect x="14" y="44" width="846" height="24" fill="#F3E8FF" />
+  <line x1="14" y1="68" x2="860" y2="68" stroke="#C084FC" stroke-width="1.5" />
+  <text x="26" y="60" font-family="'Courier New', monospace" font-size="12.5" font-weight="700" fill="#581C87">
+    File    Edit    View    Favorites    Help
+  </text>
+
+  <!-- Main Retro Grid Content Area -->
+  <rect x="16" y="70" width="842" height="184" fill="url(#screenGrad)" />
+  <rect x="16" y="70" width="842" height="184" fill="url(#retroGrid)" />
+  <rect x="16" y="70" width="842" height="184" fill="none" stroke="#C084FC" stroke-width="1.5" />
+
+  <!-- Pixel-style Sparkles -->
+  <g class="twinkle1" fill="#A855F7">
+    <rect x="76" y="96" width="4" height="16" />
+    <rect x="70" y="102" width="16" height="4" />
+  </g>
+  <g class="twinkle2" fill="#EC4899">
+    <rect x="786" y="92" width="4" height="16" />
+    <rect x="780" y="98" width="16" height="4" />
+  </g>
+  <g class="twinkle2" fill="#7E22CE">
+    <rect x="116" y="186" width="3" height="11" />
+    <rect x="112" y="190" width="11" height="3" />
+  </g>
+
+  <!-- Retro Title with Hard Pixel Shadow -->
+  <text x="440" y="122" text-anchor="middle" font-family="'Courier New', 'Lucida Console', monospace" font-size="33" font-weight="900" fill="#E9D5FF" dx="3" dy="3">
+    Oieee! Eu sou a Dani Bianchi
+  </text>
+  <text x="440" y="122" text-anchor="middle" font-family="'Courier New', 'Lucida Console', monospace" font-size="33" font-weight="900" fill="#581C87">
+    Oieee! Eu sou a Dani Bianchi<tspan class="blink" fill="#EC4899">_</tspan>
+  </text>
+
+  <!-- Classic Win95 3D Buttons -->
+  <g font-family="'Courier New', monospace" font-size="13.5" font-weight="700">
+    <rect x="206" y="142" width="210" height="30" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.5" />
+    <line x1="208" y1="170" x2="414" y2="170" stroke="#C084FC" stroke-width="2" />
+    <line x1="414" y1="144" x2="414" y2="170" stroke="#C084FC" stroke-width="2" />
+    <text x="311" y="161" text-anchor="middle" fill="#581C87">🧪 Química ➔ Tech</text>
+
+    <rect x="434" y="142" width="240" height="30" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.5" />
+    <line x1="436" y1="170" x2="672" y2="170" stroke="#C084FC" stroke-width="2" />
+    <line x1="672" y1="144" x2="672" y2="170" stroke="#C084FC" stroke-width="2" />
+    <text x="554" y="161" text-anchor="middle" fill="#581C87">ADS • Fatec Indaiatuba</text>
+  </g>
+
+  <!-- Sliding Winamp Now Playing Notification Popup (Looping!) -->
+  <g clip-path="url(#screenClip)">
+    <g class="toast">
+      <!-- Shadow -->
+      <rect x="544" y="182" width="308" height="68" fill="#A855F7" fill-opacity="0.35" />
+      <!-- Window Box -->
+      <rect x="540" y="178" width="308" height="68" fill="#EDE9FE" stroke="#581C87" stroke-width="1.8" />
+      <line x1="542" y1="180" x2="846" y2="180" stroke="#FFFFFF" stroke-width="1.5" />
+      <line x1="542" y1="180" x2="542" y2="244" stroke="#FFFFFF" stroke-width="1.5" />
+
+      <!-- Mini Winamp Title Bar -->
+      <rect x="543" y="181" width="302" height="18" fill="url(#winampBar)" />
+      <text x="550" y="193.5" font-family="'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF">
+        🎧 NOW PLAYING • winamp.exe
+      </text>
+      <rect x="830" y="183.5" width="12" height="12" fill="#FCE7F3" stroke="#581C87" stroke-width="1" />
+      <path d="M833 186.5 L839 192.5 M839 186.5 L833 192.5" stroke="#581C87" stroke-width="1.2" />
+
+      <!-- Mini LCD Screen -->
+      <rect x="546" y="202" width="296" height="39" fill="#2E1065" stroke="#A855F7" stroke-width="1.2" />
+      <text x="554" y="216" font-family="'Courier New', monospace" font-size="9.5" font-weight="700" fill="#F472B6">
+        ▶ PLAYING  •  01:42 / 03:04
+      </text>
+      <text x="554" y="232" font-family="'Courier New', monospace" font-size="12.5" font-weight="900" fill="#F3E8FF">
+        Linkin Park - Papercut
+      </text>
+
+      <!-- Animated Equalizer Bars -->
+      <rect class="bar1" x="794" y="219" width="6" height="16" fill="#C084FC" />
+      <rect class="bar2" x="803" y="215" width="6" height="20" fill="#F472B6" />
+      <rect class="bar3" x="812" y="217" width="6" height="18" fill="#A855F7" />
+      <rect class="bar4" x="821" y="221" width="6" height="14" fill="#E879F9" />
+      <rect class="bar5" x="830" y="219" width="6" height="16" fill="#C084FC" />
+    </g>
+  </g>
+
+  <!-- Classic Win95 Bottom Status Bar -->
+  <rect x="16" y="256" width="220" height="20" fill="#F3E8FF" stroke="#C084FC" stroke-width="1" />
+  <text x="24" y="270" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#6B21A8">
+    Ready... 💜
+  </text>
+
+  <rect x="240" y="256" width="618" height="20" fill="#F3E8FF" stroke="#C084FC" stroke-width="1" />
+  <text x="549" y="270" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#6B21A8">
+    ✨ bem-vindos ao meu github ✨
+  </text>
+</svg>

@@ -12,7 +12,7 @@
       <h3>🇧🇷 Sobre mim</h3>
       <p>Oieee! Eu sou a <strong>Dani Bianchi</strong> ✨</p>
       <p>
-        Sou formada em <strong>Química</strong> e hoje estou em <strong>transição de carreira para a área de Tecnologia</strong>, um sonho antigo com o qual eu sempre flertei! Na oitava série eu quase escolhi Ciência da Computação (quem sabe em outra linha do tempo eu já estaria completando uma década na área? 👀💜).
+        Sou formada em <strong>Química</strong> e hoje estou em <strong>transição de carreira para a área de Tecnologia</strong>, um sonho antigo com o qual eu sempre flertei! Na oitava série, Ciência da Computação estava na minha lista de cursos para prestar vestibular, mas em algum momento a Química venceu (quem sabe em outra linha do tempo eu já estaria completando uma década na área? 👀💜).
       </p>
       <p>
         Como boa <strong>90's kid</strong>, na época do <em>Blogspot</em> e do <em>Tumblr</em> um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara. Hoje, mergulhei de cabeça em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>Fatec Indaiatuba</strong>, onde venho aprendendo muito todos os dias, e a área que mais brilha os meus olhos atualmente é a de <strong>Inteligência Artificial</strong> 🤖✨
@@ -22,7 +22,7 @@
       <h3>🇺🇸 About me</h3>
       <p>Hi there! I'm <strong>Dani Bianchi</strong> ✨</p>
       <p>
-        I hold a degree in <strong>Chemistry</strong> and I'm currently <strong>transitioning into Tech</strong>, a field I've always been drawn to! Back in 8th grade I almost chose Computer Science (maybe in an alternate timeline I'd already be celebrating a decade in tech? 👀💜).
+        I hold a degree in <strong>Chemistry</strong> and I'm currently <strong>transitioning into Tech</strong>, a field I've always been drawn to! Back in 8th grade, Computer Science was already on my shortlist of college majors, though Chemistry eventually won me over (maybe in an alternate timeline I'd already be celebrating a decade in tech? 👀💜).
       </p>
       <p>
         As a proud <strong>90's kid</strong>, during the <em>Blogspot</em> and <em>Tumblr</em> era one of my favorite hobbies was tinkering with templates and playing around with HTML to make every page feel uniquely mine. Now, I'm diving headfirst into <strong>Systems Analysis and Development (ADS)</strong> at <strong>Fatec Indaiatuba</strong>, learning a ton every single day, and the field that excites me the most right now is <strong>Artificial Intelligence</strong> 🤖✨

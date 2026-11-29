@@ -1,6 +1,6 @@
 <!-- Custom 90s Windows 95 Pastel Banner -->
 <div align="center">
-  <img width="100%" src="./assets/banner.svg" alt="Oieee! Eu sou a Dani Bianchi - 90's Kid Edition" />
+  <img width="100%" src="./assets/banner.svg?v=90s" alt="Oieee! Eu sou a Dani Bianchi - 90's Kid Edition" />
 </div>
 
 <br/>
@@ -135,11 +135,16 @@
       <img src="https://img.shields.io/badge/GitHub-E0F2FE?style=for-the-badge&logo=github&logoColor=581C87" alt="GitHub" />
     </a>
   </p>
+
+  <br/>
+
+  <!-- Retro 90s Winamp Now Playing Widget -->
+  <img width="420" src="./assets/nowplaying.svg?v=90s" alt="Now Playing: Linkin Park - In The End" />
 </div>
 
 <br/>
 
 <!-- Custom 90s Windows 95 Pastel Taskbar Footer -->
 <div align="center">
-  <img width="100%" src="./assets/footer.svg" alt="Barra de tarefas Windows 95 - feito com amor por Dani Bianchi" />
+  <img width="100%" src="./assets/footer.svg?v=90s" alt="Barra de tarefas Windows 95 - feito com amor por Dani Bianchi" />
 </div>

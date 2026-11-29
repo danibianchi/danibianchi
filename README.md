@@ -1,6 +1,6 @@
-<!-- Custom Retro Pastel Browser Banner -->
+<!-- Custom 90s Windows 95 Pastel Banner -->
 <div align="center">
-  <img width="100%" src="./assets/banner.svg" alt="Oieee! Eu sou a Dani Bianchi" />
+  <img width="100%" src="./assets/banner.svg" alt="Oieee! Eu sou a Dani Bianchi - 90's Kid Edition" />
 </div>
 
 <br/>
@@ -15,7 +15,7 @@
         Sou formada em <strong>Química</strong> e hoje estou em <strong>transição de carreira para a área de Tecnologia</strong>, um sonho antigo com o qual eu sempre flertei! Na oitava série eu quase escolhi Ciência da Computação (quem sabe em outra linha do tempo eu já estaria completando uma década na área? 👀💜).
       </p>
       <p>
-        Na época do <em>Blogspot</em> e do <em>Tumblr</em>, um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara. Hoje, mergulhei de cabeça em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>Fatec Indaiatuba</strong>, onde venho aprendendo muito todos os dias, e a área que mais brilha os meus olhos atualmente é a de <strong>Inteligência Artificial</strong> 🤖✨
+        Como boa <strong>90's kid</strong>, na época do <em>Blogspot</em> e do <em>Tumblr</em> um dos meus passatempos favoritos era fuçar templates e brincar com HTML até deixar tudo com a minha cara. Hoje, mergulhei de cabeça em <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na <strong>Fatec Indaiatuba</strong>, onde venho aprendendo muito todos os dias, e a área que mais brilha os meus olhos atualmente é a de <strong>Inteligência Artificial</strong> 🤖✨
       </p>
     </td>
     <td width="50%" valign="top">
@@ -25,7 +25,7 @@
         I hold a degree in <strong>Chemistry</strong> and I'm currently <strong>transitioning into Tech</strong>, a field I've always been drawn to! Back in 8th grade I almost chose Computer Science (maybe in an alternate timeline I'd already be celebrating a decade in tech? 👀💜).
       </p>
       <p>
-        During the <em>Blogspot</em> and <em>Tumblr</em> era, one of my favorite hobbies was tinkering with templates and playing around with HTML to make every page feel uniquely mine. Now, I'm diving headfirst into <strong>Systems Analysis and Development (ADS)</strong> at <strong>Fatec Indaiatuba</strong>, learning a ton every single day, and the field that excites me the most right now is <strong>Artificial Intelligence</strong> 🤖✨
+        As a proud <strong>90's kid</strong>, during the <em>Blogspot</em> and <em>Tumblr</em> era one of my favorite hobbies was tinkering with templates and playing around with HTML to make every page feel uniquely mine. Now, I'm diving headfirst into <strong>Systems Analysis and Development (ADS)</strong> at <strong>Fatec Indaiatuba</strong>, learning a ton every single day, and the field that excites me the most right now is <strong>Artificial Intelligence</strong> 🤖✨
       </p>
     </td>
   </tr>
@@ -33,7 +33,7 @@
 
 <br/>
 
-<!-- Fun Chemistry + Tech Profile Card -->
+<!-- Fun 90s Kid + Chemistry + Tech Profile Card -->
 <table>
   <tr>
     <td width="65%" valign="middle">
@@ -41,9 +41,10 @@
 ```json
 {
   "nome": "Dani Bianchi",
+  "geracao": "90's kid 💿✨",
   "formacao_anterior": "Química 🧪",
   "cursando": "ADS - Fatec Indaiatuba 💻",
-  "origem_dev": "fuçando templates e HTML no Blogspot e Tumblr ✨",
+  "origem_dev": "fuçando templates e HTML no Blogspot e Tumblr 💾",
   "area_favorita": "Inteligência Artificial 🤖",
   "status": "aprendendo muito, um commit por vez 💜"
 }
@@ -58,59 +59,59 @@
 
 <br/>
 
-## 🪻 Tecnologias & Estudos | Tech Stack & Learning
+## 💾 Tecnologias & Estudos | Tech Stack & Learning
 
 <div align="center">
 
 **💻 Linguagens | Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F3E8FF?style=for-the-badge&logo=javascript&logoColor=6B21A8)
-![HTML5](https://img.shields.io/badge/HTML5-EDE9FE?style=for-the-badge&logo=html5&logoColor=6B21A8)
-![CSS3](https://img.shields.io/badge/CSS3-F3E8FF?style=for-the-badge&logo=css3&logoColor=6B21A8)
-![Java](https://img.shields.io/badge/Java-EDE9FE?style=for-the-badge&logo=openjdk&logoColor=6B21A8)
-![C](https://img.shields.io/badge/C-F3E8FF?style=for-the-badge&logo=c&logoColor=6B21A8)
-![C++](https://img.shields.io/badge/C++-EDE9FE?style=for-the-badge&logo=cplusplus&logoColor=6B21A8)
-![C#](https://img.shields.io/badge/C%23-F3E8FF?style=for-the-badge&logo=sharp&logoColor=6B21A8)
-![SQL](https://img.shields.io/badge/SQL-EDE9FE?style=for-the-badge&logo=databricks&logoColor=6B21A8)
+![JavaScript](https://img.shields.io/badge/JavaScript-F3E8FF?style=flat-square&logo=javascript&logoColor=581C87)
+![HTML5](https://img.shields.io/badge/HTML5-FCE7F3?style=flat-square&logo=html5&logoColor=581C87)
+![CSS3](https://img.shields.io/badge/CSS3-E0F2FE?style=flat-square&logo=css3&logoColor=581C87)
+![Java](https://img.shields.io/badge/Java-EDE9FE?style=flat-square&logo=openjdk&logoColor=581C87)
+![C](https://img.shields.io/badge/C-F3E8FF?style=flat-square&logo=c&logoColor=581C87)
+![C++](https://img.shields.io/badge/C++-FCE7F3?style=flat-square&logo=cplusplus&logoColor=581C87)
+![C#](https://img.shields.io/badge/C%23-E0F2FE?style=flat-square&logo=sharp&logoColor=581C87)
+![SQL](https://img.shields.io/badge/SQL-EDE9FE?style=flat-square&logo=databricks&logoColor=581C87)
 
 <br/>
 
 **🧰 Frameworks, Bancos de Dados & Ferramentas | Frameworks, Databases & Tools**
 
-![React](https://img.shields.io/badge/React-FCE7F3?style=for-the-badge&logo=react&logoColor=7E22CE)
-![Node.js](https://img.shields.io/badge/Node.js-F3E8FF?style=for-the-badge&logo=nodedotjs&logoColor=7E22CE)
-![MySQL](https://img.shields.io/badge/MySQL-FCE7F3?style=for-the-badge&logo=mysql&logoColor=7E22CE)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F3E8FF?style=for-the-badge&logo=postgresql&logoColor=7E22CE)
-![Git](https://img.shields.io/badge/Git-FCE7F3?style=for-the-badge&logo=git&logoColor=7E22CE)
-![GitHub](https://img.shields.io/badge/GitHub-F3E8FF?style=for-the-badge&logo=github&logoColor=7E22CE)
-![VS Code](https://img.shields.io/badge/VS%20Code-FCE7F3?style=for-the-badge&logo=visualstudiocode&logoColor=7E22CE)
-![Figma](https://img.shields.io/badge/Figma-F3E8FF?style=for-the-badge&logo=figma&logoColor=7E22CE)
-![Canva](https://img.shields.io/badge/Canva-FCE7F3?style=for-the-badge&logo=canva&logoColor=7E22CE)
+![React](https://img.shields.io/badge/React-E0F2FE?style=flat-square&logo=react&logoColor=581C87)
+![Node.js](https://img.shields.io/badge/Node.js-F3E8FF?style=flat-square&logo=nodedotjs&logoColor=581C87)
+![MySQL](https://img.shields.io/badge/MySQL-FCE7F3?style=flat-square&logo=mysql&logoColor=581C87)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-EDE9FE?style=flat-square&logo=postgresql&logoColor=581C87)
+![Git](https://img.shields.io/badge/Git-F3E8FF?style=flat-square&logo=git&logoColor=581C87)
+![GitHub](https://img.shields.io/badge/GitHub-FCE7F3?style=flat-square&logo=github&logoColor=581C87)
+![VS Code](https://img.shields.io/badge/VS%20Code-E0F2FE?style=flat-square&logo=visualstudiocode&logoColor=581C87)
+![Figma](https://img.shields.io/badge/Figma-EDE9FE?style=flat-square&logo=figma&logoColor=581C87)
+![Canva](https://img.shields.io/badge/Canva-FCE7F3?style=flat-square&logo=canva&logoColor=581C87)
 
 <br/>
 
 **🤖 IA & Dados (Explorando) | AI & Data (Exploring)**
 
-![IA Generativa](https://img.shields.io/badge/IA%20Generativa%20%26%20Prompts-EDE9FE?style=for-the-badge&logo=openai&logoColor=6B21A8)
-![AI & ML](https://img.shields.io/badge/AI%20%26%20Machine%20Learning-FCE7F3?style=for-the-badge&logo=probot&logoColor=6B21A8)
-![Power BI](https://img.shields.io/badge/Power%20BI-EDE9FE?style=for-the-badge&logo=powerbi&logoColor=6B21A8)
-![Excel](https://img.shields.io/badge/Excel-FCE7F3?style=for-the-badge&logo=microsoftexcel&logoColor=6B21A8)
+![IA Generativa](https://img.shields.io/badge/IA%20Generativa%20%26%20Prompts-EDE9FE?style=flat-square&logo=openai&logoColor=581C87)
+![AI & ML](https://img.shields.io/badge/AI%20%26%20Machine%20Learning-FCE7F3?style=flat-square&logo=probot&logoColor=581C87)
+![Power BI](https://img.shields.io/badge/Power%20BI-E0F2FE?style=flat-square&logo=powerbi&logoColor=581C87)
+![Excel](https://img.shields.io/badge/Excel-F3E8FF?style=flat-square&logo=microsoftexcel&logoColor=581C87)
 
 </div>
 
 <br/>
 
-## 📈 Estatísticas | GitHub Stats
+## 📟 Estatísticas | GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=danibianchi&show_icons=true&bg_color=FAF5FF&title_color=6B21A8&icon_color=A855F7&text_color=4C1D95&border_color=E9D5FF&border_radius=14&include_all_commits=true" alt="Estatísticas do GitHub de Dani Bianchi" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danibianchi&layout=compact&bg_color=FAF5FF&title_color=6B21A8&text_color=4C1D95&border_color=E9D5FF&border_radius=14" alt="Linguagens mais usadas por Dani Bianchi" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=danibianchi&show_icons=true&bg_color=FAF5FF&title_color=581C87&icon_color=A855F7&text_color=4C1D95&border_color=C084FC&border_radius=4&include_all_commits=true" alt="Estatísticas do GitHub de Dani Bianchi" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danibianchi&layout=compact&bg_color=FAF5FF&title_color=581C87&text_color=4C1D95&border_color=C084FC&border_radius=4" alt="Linguagens mais usadas por Dani Bianchi" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=danibianchi&background=FAF5FF&border=E9D5FF&border_radius=14&ring=A855F7&fire=C084FC&currStreakLabel=6B21A8&sideLabels=6B21A8&currStreakNum=4C1D95&sideNums=4C1D95&dates=7E22CE" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=danibianchi&background=FAF5FF&border=C084FC&border_radius=4&ring=A855F7&fire=EC4899&currStreakLabel=581C87&sideLabels=581C87&currStreakNum=4C1D95&sideNums=4C1D95&dates=7E22CE" alt="GitHub Streak Stats" />
 </div>
 
 <br/>
@@ -125,20 +126,20 @@
 
   <p>
     <a href="https://www.linkedin.com/in/daniela-bianchi/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-F3E8FF?style=for-the-badge&logo=linkedin&logoColor=6B21A8" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-F3E8FF?style=for-the-badge&logo=linkedin&logoColor=581C87" alt="LinkedIn" />
     </a>
     <a href="https://www.instagram.com/danivbianchi/" target="_blank">
       <img src="https://img.shields.io/badge/Instagram-FCE7F3?style=for-the-badge&logo=instagram&logoColor=7E22CE" alt="Instagram" />
     </a>
     <a href="https://github.com/danibianchi" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-EDE9FE?style=for-the-badge&logo=github&logoColor=6B21A8" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-E0F2FE?style=for-the-badge&logo=github&logoColor=581C87" alt="GitHub" />
     </a>
   </p>
 </div>
 
 <br/>
 
-<!-- Custom Pastel Footer -->
+<!-- Custom 90s Windows 95 Pastel Taskbar Footer -->
 <div align="center">
-  <img width="100%" src="./assets/footer.svg" alt="Feito com amor por Dani Bianchi" />
+  <img width="100%" src="./assets/footer.svg" alt="Barra de tarefas Windows 95 - feito com amor por Dani Bianchi" />
 </div>

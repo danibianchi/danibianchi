@@ -1,91 +1,146 @@
-<svg width="880" height="220" viewBox="0 0 880 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="880" height="260" viewBox="0 0 880 260" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="220" gradientUnits="userSpaceOnUse">
+    <linearGradient id="titleBarGrad" x1="16" y1="16" x2="864" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7E22CE" />
+      <stop offset="55%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="68" x2="880" y2="232" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAF5FF" />
       <stop offset="50%" stop-color="#F3E8FF" />
-      <stop offset="100%" stop-color="#EDE9FE" />
+      <stop offset="100%" stop-color="#FCE7F3" />
     </linearGradient>
-    <linearGradient id="barGrad" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#DDD6FE" />
-      <stop offset="50%" stop-color="#E9D5FF" />
-      <stop offset="100%" stop-color="#F5D0FE" />
-    </linearGradient>
-    <linearGradient id="titleGrad" x1="200" y1="90" x2="680" y2="140" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6B21A8" />
-      <stop offset="50%" stop-color="#9333EA" />
-      <stop offset="100%" stop-color="#A855F7" />
-    </linearGradient>
+    <pattern id="retroGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D8B4FE" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
     <style>
-      .twinkle1 { animation: twinkle 2.8s ease-in-out infinite; transform-origin: center; }
-      .twinkle2 { animation: twinkle 3.4s ease-in-out 0.8s infinite; transform-origin: center; }
-      .twinkle3 { animation: twinkle 2.4s ease-in-out 1.4s infinite; transform-origin: center; }
-      .float { animation: float 4s ease-in-out infinite; }
-      @keyframes twinkle {
-        0%, 100% { opacity: 0.35; }
-        50% { opacity: 1; }
+      .blink { animation: blink 1.2s steps(2, start) infinite; }
+      .twinkle1 { animation: twinkle 2.2s ease-in-out infinite; }
+      .twinkle2 { animation: twinkle 2.8s ease-in-out 0.9s infinite; }
+      @keyframes blink {
+        to { visibility: hidden; }
       }
-      @keyframes float {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-4px); }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 1; }
       }
     </style>
   </defs>
 
-  <!-- Outer Browser Window Card -->
-  <rect x="10" y="10" width="860" height="200" rx="18" fill="url(#bgGrad)" stroke="#D8B4FE" stroke-width="2" />
+  <!-- Retro 90s Drop Shadow -->
+  <rect x="14" y="14" width="858" height="238" fill="#C084FC" fill-opacity="0.45" />
 
-  <!-- Top Window Bar -->
-  <path d="M10 28C10 18.0589 18.0589 10 28 10H852C861.941 10 870 18.0589 870 28V48H10V28Z" fill="url(#barGrad)" />
-  <line x1="10" y1="48" x2="870" y2="48" stroke="#D8B4FE" stroke-width="1.5" />
+  <!-- Outer Win95 Window Frame -->
+  <rect x="8" y="8" width="858" height="238" fill="#EDE9FE" stroke="#6B21A8" stroke-width="2" />
+  <!-- 3D Bevel Highlights (Top & Left) -->
+  <line x1="10" y1="10" x2="864" y2="10" stroke="#FFFFFF" stroke-width="2" />
+  <line x1="10" y1="10" x2="10" y2="244" stroke="#FFFFFF" stroke-width="2" />
+  <!-- 3D Bevel Shadows (Bottom & Right) -->
+  <line x1="10" y1="244" x2="864" y2="244" stroke="#A855F7" stroke-width="2" />
+  <line x1="864" y1="10" x2="864" y2="244" stroke="#A855F7" stroke-width="2" />
 
-  <!-- Pastel Window Dots -->
-  <circle cx="34" cy="29" r="6" fill="#F9A8D4" />
-  <circle cx="54" cy="29" r="6" fill="#FDE68A" />
-  <circle cx="74" cy="29" r="6" fill="#A7F3D0" />
-
-  <!-- Cute Retro URL Pill -->
-  <rect x="260" y="19" width="360" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.85" stroke="#E9D5FF" stroke-width="1" />
-  <text x="440" y="33" text-anchor="middle" font-family="'Segoe UI', 'Fira Code', monospace" font-size="11.5" fill="#7E22CE" letter-spacing="0.4">
-    https://danibianchi.dev  •  bem-vindos ao meu github
+  <!-- Classic Win95 Title Bar -->
+  <rect x="14" y="14" width="846" height="30" fill="url(#titleBarGrad)" />
+  <text x="26" y="34" font-family="'Courier New', 'Lucida Console', monospace" font-size="14" font-weight="700" fill="#FFFFFF">
+    💾 dani_bianchi.exe • 90's Kid Edition
   </text>
 
-  <!-- Subtle Dotted Grid Pattern on Left & Right -->
-  <g fill="#C084FC" fill-opacity="0.25">
-    <circle cx="48" cy="82" r="2.2" /><circle cx="64" cy="82" r="2.2" /><circle cx="80" cy="82" r="2.2" />
-    <circle cx="48" cy="98" r="2.2" /><circle cx="64" cy="98" r="2.2" /><circle cx="80" cy="98" r="2.2" />
-    <circle cx="48" cy="114" r="2.2" /><circle cx="64" cy="114" r="2.2" /><circle cx="80" cy="114" r="2.2" />
-    <circle cx="800" cy="146" r="2.2" /><circle cx="816" cy="146" r="2.2" /><circle cx="832" cy="146" r="2.2" />
-    <circle cx="800" cy="162" r="2.2" /><circle cx="816" cy="162" r="2.2" /><circle cx="832" cy="162" r="2.2" />
-    <circle cx="800" cy="178" r="2.2" /><circle cx="816" cy="178" r="2.2" /><circle cx="832" cy="178" r="2.2" />
+  <!-- Classic Win95 Window Control Buttons (_, [], X) -->
+  <!-- Minimize -->
+  <g>
+    <rect x="782" y="19" width="22" height="20" fill="#F3E8FF" stroke="#581C87" stroke-width="1.5" />
+    <line x1="783" y1="20" x2="803" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
+    <line x1="783" y1="20" x2="783" y2="38" stroke="#FFFFFF" stroke-width="1.5" />
+    <rect x="788" y="33" width="10" height="2.5" fill="#581C87" />
+  </g>
+  <!-- Maximize -->
+  <g>
+    <rect x="807" y="19" width="22" height="20" fill="#F3E8FF" stroke="#581C87" stroke-width="1.5" />
+    <line x1="808" y1="20" x2="828" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
+    <line x1="808" y1="20" x2="808" y2="38" stroke="#FFFFFF" stroke-width="1.5" />
+    <rect x="812" y="24" width="12" height="10" fill="none" stroke="#581C87" stroke-width="1.8" />
+    <line x1="812" y1="26" x2="824" y2="26" stroke="#581C87" stroke-width="2" />
+  </g>
+  <!-- Close -->
+  <g>
+    <rect x="832" y="19" width="22" height="20" fill="#FCE7F3" stroke="#581C87" stroke-width="1.5" />
+    <line x1="833" y1="20" x2="853" y2="20" stroke="#FFFFFF" stroke-width="1.5" />
+    <line x1="833" y1="20" x2="833" y2="38" stroke="#FFFFFF" stroke-width="1.5" />
+    <path d="M838 24 L848 34 M848 24 L838 34" stroke="#581C87" stroke-width="2" stroke-linecap="square" />
   </g>
 
-  <!-- Twinkling Sparkles -->
+  <!-- Classic Menu Bar -->
+  <rect x="14" y="44" width="846" height="24" fill="#F3E8FF" />
+  <line x1="14" y1="68" x2="860" y2="68" stroke="#C084FC" stroke-width="1.5" />
+  <text x="26" y="60" font-family="'Courier New', monospace" font-size="12.5" font-weight="700" fill="#581C87">
+    File    Edit    View    Favorites    90s_Vibes    Help
+  </text>
+
+  <!-- Main Retro Grid Content Area -->
+  <rect x="16" y="70" width="842" height="146" fill="url(#screenGrad)" />
+  <rect x="16" y="70" width="842" height="146" fill="url(#retroGrid)" />
+  <rect x="16" y="70" width="842" height="146" fill="none" stroke="#C084FC" stroke-width="1.5" />
+
+  <!-- Pixel-style Sparkles -->
   <g class="twinkle1" fill="#A855F7">
-    <path d="M135 84 L138 92 L146 95 L138 98 L135 106 L132 98 L124 95 L132 92 Z" />
+    <rect x="76" y="96" width="4" height="16" />
+    <rect x="70" y="102" width="16" height="4" />
   </g>
-  <g class="twinkle2" fill="#EC4899" fill-opacity="0.65">
-    <path d="M745 80 L747.5 86.5 L754 89 L747.5 91.5 L745 98 L742.5 91.5 L736 89 L742.5 86.5 Z" />
+  <g class="twinkle2" fill="#EC4899">
+    <rect x="786" y="92" width="4" height="16" />
+    <rect x="780" y="98" width="16" height="4" />
   </g>
-  <g class="twinkle3" fill="#9333EA" fill-opacity="0.7">
-    <path d="M168 156 L170 161 L175 163 L170 165 L168 170 L166 165 L161 163 L166 161 Z" />
+  <g class="twinkle2" fill="#7E22CE">
+    <rect x="116" y="168" width="3" height="11" />
+    <rect x="112" y="172" width="11" height="3" />
   </g>
-  <g class="twinkle1" fill="#C084FC">
-    <path d="M715 150 L717 155 L722 157 L717 159 L715 164 L713 159 L708 157 L713 155 Z" />
-  </g>
-
-  <!-- Main Content -->
-  <g class="float">
-    <text x="440" y="114" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="36" font-weight="800" fill="url(#titleGrad)">
-      Oieee! Eu sou a Dani Bianchi
-    </text>
+  <g class="twinkle1" fill="#A855F7">
+    <rect x="752" y="166" width="3" height="11" />
+    <rect x="748" y="170" width="11" height="3" />
   </g>
 
-  <!-- Subtitle Pills -->
-  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="600">
-    <rect x="206" y="138" width="232" height="30" rx="15" fill="#FFFFFF" stroke="#D8B4FE" stroke-width="1.5" />
-    <text x="322" y="158" text-anchor="middle" fill="#6B21A8">🧪 Química ➔ Tech</text>
+  <!-- Retro Title with Hard Pixel Shadow -->
+  <text x="440" y="128" text-anchor="middle" font-family="'Courier New', 'Lucida Console', monospace" font-size="33" font-weight="900" fill="#E9D5FF" dx="3" dy="3">
+    Oieee! Eu sou a Dani Bianchi
+  </text>
+  <text x="440" y="128" text-anchor="middle" font-family="'Courier New', 'Lucida Console', monospace" font-size="33" font-weight="900" fill="#581C87">
+    Oieee! Eu sou a Dani Bianchi<tspan class="blink" fill="#EC4899">_</tspan>
+  </text>
 
-    <rect x="452" y="138" width="222" height="30" rx="15" fill="#FFFFFF" stroke="#D8B4FE" stroke-width="1.5" />
-    <text x="563" y="158" text-anchor="middle" fill="#6B21A8">💻 ADS • Fatec Indaiatuba</text>
+  <!-- Classic Win95 3D Pill Buttons -->
+  <g font-family="'Courier New', monospace" font-size="13" font-weight="700">
+    <!-- Button 1 -->
+    <rect x="150" y="156" width="196" height="30" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.5" />
+    <line x1="152" y1="184" x2="344" y2="184" stroke="#C084FC" stroke-width="2" />
+    <line x1="344" y1="158" x2="344" y2="184" stroke="#C084FC" stroke-width="2" />
+    <text x="248" y="175" text-anchor="middle" fill="#581C87">🧪 Química ➔ Tech</text>
+
+    <!-- Button 2 -->
+    <rect x="360" y="156" width="214" height="30" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.5" />
+    <line x1="362" y1="184" x2="572" y2="184" stroke="#C084FC" stroke-width="2" />
+    <line x1="572" y1="158" x2="572" y2="184" stroke="#C084FC" stroke-width="2" />
+    <text x="467" y="175" text-anchor="middle" fill="#581C87">💻 ADS • Fatec</text>
+
+    <!-- Button 3 -->
+    <rect x="588" y="156" width="142" height="30" fill="#FCE7F3" stroke="#6B21A8" stroke-width="1.5" />
+    <line x1="590" y1="184" x2="728" y2="184" stroke="#F472B6" stroke-width="2" />
+    <line x1="728" y1="158" x2="728" y2="184" stroke="#F472B6" stroke-width="2" />
+    <text x="659" y="175" text-anchor="middle" fill="#7E22CE">💿 90's Kid</text>
   </g>
+
+  <!-- Classic Win95 Bottom Status Bar -->
+  <rect x="16" y="220" width="240" height="20" fill="#F3E8FF" stroke="#C084FC" stroke-width="1" />
+  <text x="24" y="234" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#6B21A8">
+    Ready... 💜
+  </text>
+
+  <rect x="260" y="220" width="440" height="20" fill="#F3E8FF" stroke="#C084FC" stroke-width="1" />
+  <text x="480" y="234" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#6B21A8">
+    ✨ bem-vindos ao meu github ✨
+  </text>
+
+  <rect x="704" y="220" width="154" height="20" fill="#FCE7F3" stroke="#C084FC" stroke-width="1" />
+  <text x="781" y="234" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#7E22CE">
+    100% 90's vibes
+  </text>
 </svg>

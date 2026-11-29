@@ -64,6 +64,7 @@
 
 **💻 Linguagens | Languages**
 
+![Python](https://img.shields.io/badge/Python-EDE9FE?style=flat-square&logo=python&logoColor=581C87)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F3E8FF?style=flat-square&logo=javascript&logoColor=581C87)
 ![HTML5](https://img.shields.io/badge/HTML5-FCE7F3?style=flat-square&logo=html5&logoColor=581C87)
 ![CSS3](https://img.shields.io/badge/CSS3-E0F2FE?style=flat-square&logo=css3&logoColor=581C87)
